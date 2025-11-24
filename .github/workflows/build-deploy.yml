@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Base ${{ matrix.apps }}
         uses: './.github/actions/common-ci-setup'
@@ -128,7 +128,7 @@ jobs:
     needs: front_build
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: prod deploy ${{ matrix.apps }}
         if: github.ref == 'refs/heads/main'
